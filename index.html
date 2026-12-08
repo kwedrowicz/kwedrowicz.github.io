@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Korki — polityka prywatności</title>
+<style>
+  :root { --bg: #ffffff; --fg: #1d1d1f; --muted: #6e6e73; --line: #e5e5ea; --accent: #2f7d32; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #111113; --fg: #f2f2f7; --muted: #a1a1a6; --line: #2c2c2e; --accent: #7bc67e; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+         font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 21px; margin: 36px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); }
+  h3 { font-size: 17px; margin: 20px 0 4px; }
+  p, li { margin: 6px 0; }
+  ul { padding-left: 22px; }
+  .muted { color: var(--muted); }
+  a { color: var(--accent); }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 6px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  .wrap { overflow-x: auto; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Korki — polityka prywatności</h1>
+<p class="muted">Obowiązuje od 11 października 2026 r. · <a href="#english">English summary below</a></p>
+
+<p>Korki to aplikacja na iPhone'a, w której rodzic przydziela dziecku tygodniową pulę
+„korków" na czas przed ekranem, a dziecko samo decyduje, kiedy je wydać. Aplikacja nie
+wymaga zakładania konta, nie wyświetla reklam, nie śledzi użytkowników i nie sprzedaje
+żadnych danych.</p>
+
+<h2>Kto odpowiada za dane</h2>
+<p>Administratorem danych jest twórca aplikacji, Krzysztof Wędrowicz.
+Kontakt w sprawach prywatności: <a href="mailto:krzysztof.wedrowicz@gmail.com">krzysztof.wedrowicz@gmail.com</a>.
+Możesz też napisać przez <em>Ustawienia → Zgłoś problem</em> w aplikacji.</p>
+
+<h2>Dane, które zostają na Twoim urządzeniu</h2>
+<p>Imiona, awatary i wiek dzieci, przydziały, historia korków, ustawienia rodziny
+i podpis w historii są zapisane wyłącznie na Twoim iPhonie. Twórca aplikacji nie ma do
+nich dostępu.</p>
+<ul>
+  <li><strong>PIN rodzica</strong> jest przechowywany w pęku kluczy tylko na tym urządzeniu
+    (jako skrót kryptograficzny). Nie trafia do iCloud, kopii zapasowych ani do twórcy.</li>
+  <li><strong>Powiadomienia</strong> o końcu czasu i <strong>liczniki czasu na ekranie blokady</strong>
+    (Live Activity, z imionami dzieci) są lokalne — tworzy je i aktualizuje sam telefon,
+    bez serwera. Liczniki wyłączysz w Ustawieniach iPhone'a → Korki → Live Activities.</li>
+  <li><strong>Kopie zapasowe</strong> (pliki <code>.korki</code>) powstają na urządzeniu.
+    Trafiają tam, dokąd sam je wyślesz (AirDrop, Wiadomości, Pliki). Nie zawierają PIN-u.</li>
+  <li><strong>Dziennik działania</strong> aplikacji (dane techniczne, bez imion dzieci) jest
+    przechowywany na urządzeniu przez 14 dni. Wychodzi z telefonu tylko wtedy, gdy
+    wyślesz zgłoszenie problemu.</li>
+</ul>
+
+<h2>Wspólne dane rodziny (iCloud)</h2>
+<p>Jeśli włączysz <em>Wspólne dane rodziny</em>, dzieci, korki, historia i zasady rodziny
+są zapisywane w Twoim iCloud (usługa CloudKit firmy Apple) i udostępniane wyłącznie osobom,
+które sam zaprosisz. Dane przetwarza Apple zgodnie ze swoją
+<a href="https://www.apple.com/pl/legal/privacy/">polityką prywatności</a>; twórca aplikacji
+nie ma do nich dostępu. Udostępnianie możesz w każdej chwili zakończyć w aplikacji.</p>
+
+<h2>Dane wysyłane do twórcy aplikacji</h2>
+<p>Do diagnozowania błędów aplikacja korzysta z usługi <strong>Sentry</strong>
+(Functional Software, Inc.), z danymi przechowywanymi w regionie Unii Europejskiej
+(Niemcy). Wysyłane dane nie zawierają imion dzieci, PIN-u, opisów korekt, zrzutów ekranu,
+nazwy urządzenia ani adresu IP. Każde zdarzenie jest powiązane wyłącznie z losowym
+identyfikatorem instalacji aplikacji, a dziecko — jeśli w ogóle — z losowym skrótem
+technicznym, z którego nie da się odczytać imienia.</p>
+
+<div class="wrap">
+<table>
+  <tr><th>Rodzaj</th><th>Co zawiera</th><th>Domyślnie</th><th>Podstawa (RODO)</th></tr>
+  <tr>
+    <td>Raporty o błędach</td>
+    <td>Awarie i zawieszenia aplikacji, komunikaty błędów, stos wywołań, wersja aplikacji
+      i iOS, model urządzenia, język, strefa czasowa, liczba uruchomień bez awarii.</td>
+    <td>Włączone — możesz wyłączyć</td>
+    <td>Prawnie uzasadniony interes: utrzymanie działającej aplikacji (art. 6 ust. 1 lit. f)</td>
+  </tr>
+  <tr>
+    <td>Anonimowe statystyki użycia</td>
+    <td>Zdarzenia w aplikacji, np. „wydano 2 korki", „rodzic zrobił korektę",
+      „wykonano reset tygodniowy" — liczby, bez treści i imion.</td>
+    <td>Wyłączone — aplikacja pyta raz o zgodę</td>
+    <td>Zgoda (art. 6 ust. 1 lit. a), którą możesz w każdej chwili wycofać</td>
+  </tr>
+  <tr>
+    <td>Zgłoszenie problemu</td>
+    <td>Twój opcjonalny opis problemu i techniczny raport z ostatnich 14 dni
+      (bez imion dzieci). Wysyłane tylko, gdy sam stukniesz „Wyślij".</td>
+    <td>Tylko na Twoje żądanie</td>
+    <td>Prawnie uzasadniony interes: obsługa zgłoszenia (art. 6 ust. 1 lit. f)</td>
+  </tr>
+</table>
+</div>
+
+<p>Raporty o błędach i statystyki włączysz lub wyłączysz w aplikacji: tryb rodzica →
+<em>Ustawienia → Diagnostyka</em>. Dane w Sentry są przechowywane do 90 dni, a następnie
+usuwane automatycznie.</p>
+
+<h2>Dzieci</h2>
+<p>Z aplikacji korzystają dzieci, ale na urządzeniu rodzica i pod jego nadzorem. Aplikacja
+nie zbiera od dzieci danych kontaktowych, nie zawiera reklam ani linków do zakupów, a dane
+wysyłane do twórcy nie pozwalają zidentyfikować dziecka.</p>
+
+<h2>Twoje prawa</h2>
+<p>Masz prawo dostępu do swoich danych, ich sprostowania, usunięcia, ograniczenia
+przetwarzania, sprzeciwu wobec przetwarzania oraz wycofania zgody w dowolnym momencie.
+Ponieważ dane diagnostyczne nie są powiązane z Twoją tożsamością, do realizacji żądania
+możemy potrzebować pomocy w ich odnalezieniu (np. daty zgłoszenia problemu). Wszystkie dane
+na urządzeniu usuniesz, usuwając aplikację. Przysługuje Ci też skarga do Prezesa Urzędu
+Ochrony Danych Osobowych (<a href="https://uodo.gov.pl">uodo.gov.pl</a>).</p>
+
+<h2>Zmiany</h2>
+<p>O istotnych zmianach tej polityki poinformujemy w opisie nowej wersji aplikacji.
+Aktualna wersja jest zawsze pod tym adresem.</p>
+
+<h2 id="english">English summary</h2>
+<p>Korki is a Polish-language iPhone app that helps parents give children a weekly budget
+of screen time. It has no accounts, no ads and no tracking, and does not sell data.</p>
+<ul>
+  <li>Children's names, history, settings and the parent PIN stay on the device. The PIN
+    never leaves the device's keychain.</li>
+  <li>Optional family sharing stores data in the user's own iCloud (Apple CloudKit), shared
+    only with people the user invites. The developer has no access to it.</li>
+  <li>Crash and error reports (on by default, can be turned off) and anonymous usage
+    statistics (off by default, opt-in) are sent to Sentry (EU data region) without
+    children's names, PIN, free-text labels, screenshots, device name or IP address,
+    linked only to a random installation ID. Retained for up to 90 days.</li>
+  <li>"Report a problem" sends the user's optional comment and a 14-day technical log only
+    when the user taps Send.</li>
+  <li>Data controller: Krzysztof Wędrowicz, <a href="mailto:krzysztof.wedrowicz@gmail.com">krzysztof.wedrowicz@gmail.com</a>.</li>
+</ul>
+
+</main>
+</body>
+</html>
